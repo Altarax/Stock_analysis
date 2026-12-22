@@ -24,7 +24,7 @@ At this point I didn't make your life easy if you want to test this website on y
 So, try it online but if you want to test it at home and you don't find how to do it, send me something.  
 
 ## Can we have the database ?
-Yes, ask me and I'll send it to you : [Altarax](https://github.com/Altarax)  
+You can request a copy from [Altarax](https://github.com/Altarax) by opening an issue in this repository.  
 I can't give it here because it's too big.
 
 ## Example
